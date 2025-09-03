@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img src="Imagens/Página Inicial/Logo.jpeg" alt="Logo" class="logo">
+
+
+        <img src="Imagens/Página Inicial/Macote1.png" alt="Mascote" class="mascote-header">
+     
+
+
+        <div class="menu-toggle" onclick="document.body.classList.toggle('menu-open')">
+            <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+            <svg class="header_icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                version="1.1" viewBox="0 0 17 17">
+                <g>
+                </g>
+                <path d="M16 3v2h-15v-2h15zM1 10h15v-2h-15v2zM1 15h15v-2h-15v2z" />
+            </svg>
+
+        </div>
+
+        <div class="search">
+            <input type="text" placeholder="Buscar...">
+        </div>
+
+
+        <div class="icon">
+            <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+            <svg class="header_icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                version="1.1" viewBox="0 0 17 17">
+                <g>
+                </g>
+                <path
+                    d="M2.75 12.5c-0.965 0-1.75 0.785-1.75 1.75s0.785 1.75 1.75 1.75 1.75-0.785 1.75-1.75-0.785-1.75-1.75-1.75zM2.75 15c-0.414 0-0.75-0.337-0.75-0.75s0.336-0.75 0.75-0.75 0.75 0.337 0.75 0.75-0.336 0.75-0.75 0.75zM11.25 12.5c-0.965 0-1.75 0.785-1.75 1.75s0.785 1.75 1.75 1.75 1.75-0.785 1.75-1.75-0.785-1.75-1.75-1.75zM11.25 15c-0.414 0-0.75-0.337-0.75-0.75s0.336-0.75 0.75-0.75 0.75 0.337 0.75 0.75-0.336 0.75-0.75 0.75zM13.371 2l-0.302 2h-13.143l1.118 8.036h11.913l1.038-7.463 0.236-1.573h2.769v-1h-3.629zM12.926 5l-0.139 1h-11.574l-0.139-1h11.852zM1.914 11.036l-0.561-4.036h11.295l-0.561 4.036h-10.173z" />
+            </svg>
+        </div>
+        <div class="icon">
+            <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+            <svg class="header_icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                version="1.1" viewBox="0 0 17 17">
+                <g>
+                </g>
+                <path
+                    d="M17 16.488c-0.063-2.687-2.778-4.999-6.521-5.609v-1.374c0.492-0.473 0.842-1.207 1.071-1.833 0.332-0.166 0.624-0.536 0.794-1.033 0.238-0.688 0.146-1.323-0.206-1.629 0.028-0.238 0.046-0.481 0.015-0.723-0.079-0.663 0.065-1.038 0.194-1.368 0.106-0.277 0.229-0.591 0.106-0.945-0.442-1.273-1.727-1.974-3.618-1.974l-0.264 0.005c-1.313 0.047-1.707 0.6-1.971 1.115-0.033 0.062-0.077 0.146-0.077 0.151-1.712 0.153-1.697 1.569-1.684 2.707l0.003 0.369c0 0.205 0.009 0.419 0.026 0.639-0.425 0.3-0.504 1.005-0.179 1.737 0.185 0.415 0.452 0.729 0.749 0.892 0.243 0.674 0.625 1.47 1.179 1.965v1.283c-3.798 0.589-6.554 2.907-6.617 5.625l-0.012 0.512h17.023l-0.011-0.512zM1.054 16c0.392-2.094 2.859-3.821 6.122-4.204l0.441-0.052v-2.666l-0.216-0.15c-0.393-0.272-0.791-0.947-1.090-1.851l-0.083-0.281-0.294-0.051c-0.053-0.019-0.208-0.153-0.33-0.428-0.075-0.168-0.104-0.312-0.112-0.415l0.51 0.143-0.096-0.749c-0.042-0.33-0.064-0.651-0.064-0.95l-0.003-0.38c-0.015-1.341 0.051-1.634 0.773-1.699 0.545-0.048 0.752-0.449 0.876-0.689 0.15-0.292 0.28-0.543 1.12-0.574l0.227-0.004c0.829 0 2.279 0.169 2.669 1.282 0 0.043-0.052 0.177-0.090 0.275-0.145 0.374-0.364 0.939-0.254 1.853 0.024 0.188-0.007 0.424-0.040 0.675l-0.089 0.805 0.441-0.048c0.008 0.104-0.004 0.269-0.075 0.472-0.097 0.289-0.242 0.438-0.237 0.454h-0.36l-0.114 0.342c-0.283 0.853-0.65 1.497-1.009 1.768l-0.198 0.15v2.726l0.438 0.055c3.211 0.401 5.641 2.123 6.030 4.192h-14.893z" />
+            </svg>
+        </div>
+        <a href="quemsomos.html" class="btn-quemsomos">Quem Somos</a>
+    </header>
+
+
+
+    <div class="hero">
+        <img src="Imagens/Página Inicial/Ofertas Relâmpago.png" alt="Ofertas Relâmpago">
+    </div>
+
+
+    <section class="produtos">
+        <div class="produto">
+            <img src="Imagens/Página Inicial/Placa de Vídeo.png" alt="Placa de Vídeo">
+            <h3>Placa de Vídeo RX 6600 CLD 8G</h3>
+            <p class="preco">R$ 1.499,99</p>
+        </div>
+        <div class="produto">
+            <img src="Imagens/Página Inicial/Ps5.png" alt="PlayStation 5">
+            <h3>Console Sony PlayStation 5 Slim</h3>
+            <p class="preco">R$ 3.626,07</p>
+        </div>
+        <div class="produto">
+            <img src="Imagens/Página Inicial/Teclado Gamer.jpg" alt="Teclado Gamer">
+            <h3>Teclado Mecânico Gamer</h3>
+            <p class="preco">R$ 579,90</p>
+        </div>
+    </section>
+
+
+    <section class="promo">
+        <div class="texto1">Descontos especiais em gabinetes, até 20% de desconto</div>
+        <img src="Imagens/Página Inicial/Setup.png" alt="Setup">
+        <div class="texto2">Saia com o seu PC montado ainda hoje!!!</div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <img src="Imagens/Mascote2.png" alt="Mascote" class="mascote-footer">
+            <p>© 2025 Hardware Store - Todos os direitos reservados</p>
+            <ul>
+                <li><a href="#">Política de Privacidade</a></li>
+                <li><a href="#">Termos de Uso</a></li>
+                <li><a href="#">Suporte</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
